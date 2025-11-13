@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Order_Date_Check</fullName>
+    <active>true</active>
+    <errorConditionFormula>Order__c  &lt;&gt;  TODAY()</errorConditionFormula>
+    <errorDisplayField>Order__c</errorDisplayField>
+    <errorMessage>Enter today&apos;s date</errorMessage>
+</ValidationRule>

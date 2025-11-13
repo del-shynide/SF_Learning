@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Seats_Check</fullName>
+    <active>true</active>
+    <errorConditionFormula>Total_Seats__c  &lt; 10</errorConditionFormula>
+    <errorDisplayField>Total_Seats__c</errorDisplayField>
+    <errorMessage>Enter valid number of seats</errorMessage>
+</ValidationRule>

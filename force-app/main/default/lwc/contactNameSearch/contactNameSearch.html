@@ -1,0 +1,17 @@
+<template>
+    <lightning-card>
+        <lightning-input label="Enter name to search"  onchange={stringchangeHandler}></lightning-input>
+        <lightning-button label="Get Contacts" onclick={getcontacts}></lightning-button>
+        <template if:true={responseReceived}>
+            <template for:each={contacts} for:item="con">
+                <p key={con.id}>
+                    <b>Contact Name:</b> {con.Name}<br/>
+                    <b>Email: </b>{con.Email}<br/>
+                    <b>Account Name: </b>{con.Account.Name}
+                    <br/>
+                    <br/>
+                </p>
+            </template>
+        </template>
+    </lightning-card>
+</template>

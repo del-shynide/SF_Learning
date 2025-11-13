@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Fare</fullName>
+    <active>true</active>
+    <errorConditionFormula>Fare__c   &gt;  50000  ||   Fare__c   &lt;  1000</errorConditionFormula>
+    <errorDisplayField>Fare__c</errorDisplayField>
+    <errorMessage>Enter a valid fare between 1000 &amp; 50000</errorMessage>
+</ValidationRule>

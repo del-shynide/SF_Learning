@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Menu_Price</fullName>
+    <active>true</active>
+    <errorConditionFormula>Price__c  &lt;100  ||   Price__c  &gt;2000</errorConditionFormula>
+    <errorDisplayField>Price__c</errorDisplayField>
+    <errorMessage>Please enter the price between 100 and 2000</errorMessage>
+</ValidationRule>

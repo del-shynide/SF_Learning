@@ -1,0 +1,31 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Order Summary Details",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "attributes" : {
+          "dxpStyle" : {
+            "isVisible" : false
+          }
+        },
+        "id" : "ca67a6d6-44d0-420f-aad0-8eb06a013fdf"
+      }, {
+        "attributes" : {
+          "dxpStyle" : {
+            "isVisible" : false
+          }
+        },
+        "id" : "b8f64458-3917-4748-a6de-f1f3ba5c99ea"
+      }, {
+        "attributes" : {
+          "dxpStyle" : {
+            "isVisible" : false
+          }
+        },
+        "id" : "5b109f65-a85c-4e5b-988b-2d566c3124c3"
+      } ]
+    }
+  },
+  "urlName" : "order-summary-details"
+}

@@ -1,0 +1,22 @@
+<apex:page standardController="Contact" recordSetVar="Contacts" >
+    <apex:pageblock title="Contact Page" tabStyle="contact">
+        <apex:pageBlockSection title="All Contacts" collapsible="false" columns="1">
+            <apex:pageBlockTable value="{!Contacts}" var="ld">
+                <apex:column >
+                <apex:outputlink style="color:blue" value="{!URLFOR($Action.Contact.View,ld.Id)}">View</apex:outputlink>
+                </apex:column>
+                <apex:column >
+                <apex:outputlink style="color:blue" value="{!URLFOR($Action.Contact.Edit,ld.Id)}">Edit</apex:outputlink>
+                </apex:column>
+                <apex:column >
+                <apex:outputlink style="color:red" value="{!URLFOR($Action.Contact.Delete,ld.Id)}">Delete</apex:outputlink>
+                </apex:column>
+                <apex:column value="{!ld.Name}"/>
+                <apex:column value="{!ld.Title}"/>
+                <apex:column value="{!ld.Department}"/>
+                <apex:column value="{!ld.Gender__c}"/>
+            </apex:pageBlockTable>
+        </apex:pageBlockSection>
+    
+    </apex:pageblock>
+</apex:page>

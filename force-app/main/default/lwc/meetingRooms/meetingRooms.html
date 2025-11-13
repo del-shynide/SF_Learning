@@ -1,0 +1,12 @@
+<template>
+    <p>This is coming from meeting rooms</p>
+    <template for:each={meetingRoomInfo} for:item="meeting">
+        <p key={meeting.roomName}>
+            <c-meeting-room meeting-room-info={meeting}></c-meeting-room>
+        </p>
+    </template>
+     <p>
+        You have selected : {selectedMeetingRoom}
+     </p>
+    
+</template>

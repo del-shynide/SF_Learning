@@ -1,0 +1,13 @@
+{
+  "type" : "sfdc_cms__themeLayout",
+  "title" : "External Layout",
+  "contentBody" : {
+    "component" : {
+      "attributes" : { },
+      "definition" : "b2c_lite_commerce:externalLayout",
+      "id" : "4f214d90-2161-4017-9862-a17bdad192cc",
+      "type" : "component"
+    }
+  },
+  "urlName" : "external-layout"
+}

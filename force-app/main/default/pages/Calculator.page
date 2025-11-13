@@ -1,0 +1,19 @@
+<apex:page controller="myApexclass">
+ <apex:form >
+ <apex:pageBlock >
+   <apex:pageBlockSection >
+ 
+      <p>Enter First Number: </p>
+      <apex:inputText value="{!num1Input}"/>
+      <p>Enter Second Number: </p>
+      <apex:inputText value="{!num2Input}"/>
+      
+      <apex:commandButton value="ADD" action="{!Add}"/> 
+      <apex:commandButton value="SUBTRACT" action="{!Sub}"/> 
+      <apex:commandButton value="MULTIPLY" action="{!Mul}"/> 
+      <apex:commandButton value="DIVIDE" action="{!Div}"/> 
+      <apex:outputText >{!message}</apex:outputText>
+   </apex:pageBlockSection>
+ </apex:pageBlock>
+ </apex:form>
+</apex:page>

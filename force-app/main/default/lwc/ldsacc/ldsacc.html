@@ -1,0 +1,14 @@
+<template>
+    <lightning-card>
+        <lightning-input label="Account Name" name="accname" onchange={accValueHandler}></lightning-input>
+        <lightning-input label="Account Phone" onchange={phoneValueHandler}></lightning-input>
+        <lightning-input label="Account Website" onchange={websiteValueHandler}></lightning-input>
+        
+        <lightning-button label="Create Account" onclick={createAccount}></lightning-button>
+        <lightning-card title="Account record">
+            <p><lightning-formatted-text value={retAccountName}></lightning-formatted-text></p>
+            <p><lightning-formatted-phone value={retAccountPhone}></lightning-formatted-phone></p>
+            <p><lightning-formatted-url value={retAccountWebsite}></lightning-formatted-url></p>
+        </lightning-card>
+    </lightning-card>
+</template>

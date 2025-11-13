@@ -1,0 +1,17 @@
+<template>
+    <lightning-card>
+        <div class="slds-page-header">
+            <div class="slds-align_absolute-center">
+                <div class="slds-text-heading_large">
+                    <p>BMI Calculator</p>
+                </div>
+            </div>
+        </div>
+
+        <lightning-input label="Enter weight in Kg" onchange={weightValueHandler}></lightning-input>
+        <lightning-input label="Enter height in meters"  onchange={heightValueHandler}></lightning-input>
+        <lightning-button label="Calculate BMI" onclick={bmiHandler}></lightning-button>
+    
+        <p>BMI : {result}</p>
+    </lightning-card>
+</template>

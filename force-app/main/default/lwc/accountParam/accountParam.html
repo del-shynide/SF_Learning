@@ -1,0 +1,14 @@
+<template>
+    <lightning-card>
+        <lightning-input label="Enter number of account" type="Number" onchange={numberchangeHandler}></lightning-input>
+        <lightning-button label="Get accounts" onclick={getaccounts}></lightning-button>
+        <template if:true={responseReceived}>
+            <template for:each={accounts} for:item="acc">
+                <p key={acc.id}>
+                    {acc.Name}<br/>
+                    {acc.Phone}<br/>
+                </p>
+            </template>
+        </template>
+    </lightning-card>
+</template>

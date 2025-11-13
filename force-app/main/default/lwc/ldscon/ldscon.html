@@ -1,0 +1,10 @@
+<template>
+    <lightning-card>
+        <lightning-input label="Name" name="conname" onchange={nameHandler}></lightning-input>
+        <lightning-input label="Gender" onchange={genderHandler}></lightning-input>
+        <lightning-input label="Phone" onchange={phoneHandler}></lightning-input>
+        <lightning-input label="Email" onchange={emailHandler}></lightning-input>  
+        
+        <lightning-button label="Create Contact" onclick={createContact}></lightning-button>
+    </lightning-card>
+</template>

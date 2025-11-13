@@ -1,0 +1,45 @@
+<template>
+    <lightning-card>
+        <div class="slds-page-header">
+            <div class="slds-align_absolute-center">
+                <div class="slds-text-heading_large">
+                <p> {greetings}</p>
+            </div>
+        </div>
+        </div>
+        <template if:true={conditionalRendering}>
+            <p>Message is displayed</p>
+         </template>
+         <template for:each={subjects} for:item="sub">
+            <p key={sub}>
+                {sub}
+            </p>
+         </template>
+         <template iterator:it={subjects}>
+            <p key={it.value}>
+                {it.value}
+                
+            </p>
+         </template>
+        <div class="slds-page-header">
+            <div class="slds-align_absolute-center">
+                <div class="slds-text-heading_large">
+                <p>Registration Page</p>
+            </div>
+        </div>
+        </div>
+        <div class="inputs">
+       
+        <lightning-input type="text" label="Enter some text" placeholder="type here..."></lightning-input>
+        <lightning-input type="Email" label="Enter email"></lightning-input>
+        <lightning-input type="tel" label="Phone"></lightning-input>
+    
+</div>
+
+<div class="slds-align_absolute-center">
+        <lightning-button label="Submit"></lightning-button>
+        </div>
+    </lightning-card>
+   
+   
+</template>
